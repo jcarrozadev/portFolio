@@ -1,14 +1,1 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="512" height="512" rx="112" fill="#0B1120"></rect>
-
-  <rect x="32" y="32" width="448" height="448" rx="96" stroke="#38BDF8" stroke-width="10" opacity="0.45"></rect>
-
-  <path d="M138 178L86 256L138 334" stroke="#38BDF8" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"></path>
-  <path d="M374 178L426 256L374 334" stroke="#38BDF8" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"></path>
-
-  <text x="256" y="295" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="118" font-weight="900" letter-spacing="-8" fill="#F8FAFC">
-    JAC
-  </text>
-
-  <path d="M206 348H306" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"></path>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#171c23"/><path d="M37 14v27c0 8-5 12-13 12h-7v-8h6c4 0 5-2 5-5V14h9Z" fill="#f3f5f8"/><circle cx="47" cy="47" r="5" fill="#7cabff"/></svg>

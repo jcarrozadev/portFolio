@@ -1,80 +1,306 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Javier Arias Carroza | Desarrollador Web</title>
-  <meta name="description" content="Perfil profesional resumido de Javier Arias Carroza, desarrollador web fullstack junior.">
-
-  <link rel="shortcut icon" href="./assets/img/favicon.svg" type="image/x-icon" />
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-
-  <link rel="stylesheet" href="assets/css/stylesheet.css">
-  <link rel="stylesheet" href="assets/css/home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111418">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Portfolio de Javier Arias Carroza, desarrollador web full stack junior. Proyectos en PHP, Laravel, JavaScript y MySQL, experiencia en THB Hotels y contacto profesional.">
+  <meta name="author" content="Javier Arias Carroza">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Javier Arias Carroza · Desarrollador web">
+  <meta property="og:description" content="Proyectos, experiencia y stack técnico de Javier Arias Carroza. Desarrollo web full stack.">
+  <title>Javier Arias Carroza · Desarrollador web</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>try{var t=localStorage.getItem('jac-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
-
-<body class="home-body">
-
-  <main class="home-page">
-    <section class="home-card">
-
-      <div class="home-profile">
-        <img src="https://github.com/jcarrozadev.png" alt="Javier Arias Carroza">
-
-        <span class="home-status">
-          Disponible para empleo inmediato
-        </span>
-
-        <h1>Javier Arias Carroza</h1>
-
-        <h2>Desarrollador Web Fullstack Junior</h2>
-
-        <p>
-          Desarrollo aplicaciones web, interfaces cuidadas y sistemas interactivos
-          con Laravel, PHP, JavaScript, MySQL, HTML, CSS y Lua.
-        </p>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Javier Arias Carroza, inicio"><span class="brand-mark" aria-hidden="true">J<span>.</span></span><span>jcarrozadev</span></a>
+      <nav class="navigation" id="navigation" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Cambiar a tema claro" title="Cambiar tema">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <a class="header-cv" href="assets/cv/Curriculum_2026_JavierAriasCarroza.pdf" download>CV <span aria-hidden="true">↓</span></a>
+        <button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menú"><span></span><span></span></button>
       </div>
-
-      <div class="home-stack">
-        <span>Laravel</span>
-        <span>PHP</span>
-        <span>JavaScript</span>
-        <span>MySQL</span>
-        <span>Lua</span>
-        <span>React</span>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="availability"><span aria-hidden="true"></span> Disponible para nuevas oportunidades</p>
+        <h1 id="hero-title">Javier Arias<br class="name-break"> Carroza<span class="accent">.</span></h1>
+        <p class="hero-role">Desarrollador web <span>full stack.</span></p>
+        <p class="hero-copy">Desarrollo aplicaciones web y herramientas de gestión con PHP, Laravel, JavaScript y MySQL. Me interesa construir interfaces claras y sistemas bien estructurados que sean fáciles de mantener.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↘</span></a>
+          <a class="button button-outline" href="assets/cv/Curriculum_2026_JavierAriasCarroza.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/jcarrozadev" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/jcarrozadev/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="mailto:jariascarroza@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-
-      <div class="home-actions">
-        <a href="./portfolio.html" class="btn-main">
-          Ver portfolio completo
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
-
-        <a href="./assets/cv/Curriculum_2026_JavierAriasCarroza.pdf" target="_blank" class="btn-ghost">
-          Descargar CV
-          <i class="fa-solid fa-file-arrow-down"></i>
-        </a>
+      <aside class="profile-panel" aria-label="Perfil profesional">
+        <div class="profile-top">
+          <img src="https://github.com/jcarrozadev.png" alt="Javier Arias Carroza" width="72" height="72">
+          <div><p class="profile-name">Javier Arias Carroza</p><p class="profile-location">Badajoz, España</p></div>
+        </div>
+        <dl class="profile-facts">
+          <div><dt>Perfil</dt><dd>Desarrollador junior</dd></div>
+          <div><dt>Experiencia técnica</dt><dd>6 meses en THB Hotels</dd></div>
+          <div><dt>Formación</dt><dd>Técnico Superior en DAW</dd></div>
+          <div><dt>Stack principal</dt><dd>Laravel · PHP · MySQL</dd></div>
+        </dl>
+        <a class="profile-link" href="#experiencia">Ver trayectoria <span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+    <section class="section shell" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div><h2 id="projects-title">Proyectos destacados</h2><p>Aplicaciones web, herramientas internas y sistemas interactivos.</p></div>
+        <a class="text-link heading-link" href="https://github.com/jcarrozadev" target="_blank" rel="noopener noreferrer">Mi GitHub <span aria-hidden="true">↗</span></a>
       </div>
-
-      <div class="home-socials">
-        <a href="https://github.com/jcarrozadev" target="_blank" aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-
-        <a href="https://linkedin.com/in/javier-arias-carroza-0318582b4" target="_blank" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin"></i>
-        </a>
-
-        <a href="mailto:jariascarroza@gmail.com" aria-label="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
+      <div class="project-grid">
+        
+    <article class="project-card">
+      <button class="project-visual" type="button" data-project="lele-resin" aria-label="Ver detalles y capturas de Lele Resin">
+        <img src="assets/img/projects/leleresin.webp" alt="Captura real de Lele Resin" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>E-commerce · Full stack</span><span class="project-status">En desarrollo</span></div>
+        <h3>Lele Resin</h3>
+        <p>Tienda online de productos personalizados con catálogo, pedidos y un panel de administración para gestionar el negocio.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="lele-resin">Ver proyecto <span aria-hidden="true">→</span></button></div>
       </div>
-
+    </article>
+    <article class="project-card">
+      <button class="project-visual" type="button" data-project="gestor-guardias" aria-label="Ver detalles y capturas de Gestor de Guardias">
+        <img src="assets/img/projects/guardsevg.webp" alt="Captura real de Gestor de Guardias" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Aplicación de gestión · DAW</span><span class="project-status">Código público</span></div>
+        <h3>Gestor de Guardias</h3>
+        <p>Herramienta para centros educativos que facilita la organización de guardias, asignaciones y disponibilidad del profesorado.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="gestor-guardias">Ver proyecto <span aria-hidden="true">→</span></button><a class="text-link code-link" href="https://github.com/jcarrozadev/tfc_evg" target="_blank" rel="noopener noreferrer">Código <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="project-card">
+      <button class="project-visual" type="button" data-project="aliados-weazel" aria-label="Ver detalles y capturas de Aliados Weazel">
+        <img src="assets/img/projects/aliados_weazel.webp" alt="Captura real de Aliados Weazel" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Plataforma multimedia · FiveM</span><span class="project-status">Código público</span></div>
+        <h3>Aliados Weazel</h3>
+        <p>Sistema de noticias y contenidos multimedia en tiempo real para entornos multijugador, con comunicación cliente-servidor.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Lua</li><li>JavaScript</li><li>React</li><li>MySQL</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="aliados-weazel">Ver proyecto <span aria-hidden="true">→</span></button><a class="text-link code-link" href="https://github.com/jcarrozadev/aliados_weazel" target="_blank" rel="noopener noreferrer">Código <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="project-card">
+      <button class="project-visual" type="button" data-project="aliados-network" aria-label="Ver detalles y capturas de Aliados Network">
+        <img src="assets/img/projects/aliados_network.webp" alt="Captura real de Aliados Network" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Plataforma web · Proyecto personal</span><span class="project-status">En desarrollo</span></div>
+        <h3>Aliados Network</h3>
+        <p>Plataforma web que reúne proyectos y recursos de una comunidad de videojuegos bajo una identidad común.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Astro</li><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="aliados-network">Ver proyecto <span aria-hidden="true">→</span></button></div>
+      </div>
+    </article>
+      </div>
+      <details class="archive">
+        <summary><span>Más proyectos <span class="archive-count">(7)</span></span><span class="summary-icon" aria-hidden="true">+</span></summary>
+        <div class="project-grid archive-grid">
+          
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="aliados-fbi" aria-label="Ver detalles y capturas de Aliados FBI">
+        <img src="assets/img/projects/aliados_fbi/12.webp" alt="Captura real de Aliados FBI" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Sistema de gestión · FiveM</span><span class="project-status">Repositorio privado</span></div>
+        <h3>Aliados FBI</h3>
+        <p>Tablet de gestión operativa en un entorno de ficción multijugador, con módulos de consulta, seguimiento y administración.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Lua</li><li>JavaScript</li><li>React</li><li>MySQL</li><li>HTML</li><li>CSS</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="aliados-fbi">Ver proyecto <span aria-hidden="true">→</span></button></div>
+      </div>
+    </article>
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="aliados-admin" aria-label="Ver detalles y capturas de Aliados Admin">
+        <img src="assets/img/projects/aliados_admin/1.webp" alt="Captura real de Aliados Admin" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Panel de administración · FiveM</span><span class="project-status">Sin enlace público</span></div>
+        <h3>Aliados Admin</h3>
+        <p>Panel de administración en tiempo real para gestionar jugadores, herramientas de moderación y datos del servidor.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Lua</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>NUI</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="aliados-admin">Ver proyecto <span aria-hidden="true">→</span></button></div>
+      </div>
+    </article>
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="aliados-items" aria-label="Ver detalles y capturas de Aliados Items">
+        <img src="assets/img/projects/aliados_items.webp" alt="Captura real de Aliados Items" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Herramienta de gestión · FiveM</span><span class="project-status">Código público</span></div>
+        <h3>Aliados Items</h3>
+        <p>Catálogo interactivo de ítems con búsqueda, filtros, categorías y ordenación para administración del servidor.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Lua</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="aliados-items">Ver proyecto <span aria-hidden="true">→</span></button><a class="text-link code-link" href="https://github.com/jcarrozadev/aliados_items" target="_blank" rel="noopener noreferrer">Código <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="concesionario" aria-label="Ver detalles y capturas de Concesionario de Coches">
+        <img src="assets/img/projects/concesionario.webp" alt="Captura real de Concesionario de Coches" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Aplicación CRUD · Formación dual</span><span class="project-status">Código público</span></div>
+        <h3>Concesionario de Coches</h3>
+        <p>Aplicación de gestión de vehículos desarrollada durante la formación dual, con operaciones CRUD.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="concesionario">Ver proyecto <span aria-hidden="true">→</span></button><a class="text-link code-link" href="https://github.com/jcarrozadev/concesionarioCoches" target="_blank" rel="noopener noreferrer">Código <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="task-manager" aria-label="Ver detalles y capturas de Gestor de Tareas">
+        <img src="assets/img/projects/taskManager.webp" alt="Captura real de Gestor de Tareas" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Aplicación interna</span><span class="project-status">Proyecto privado</span></div>
+        <h3>Gestor de Tareas</h3>
+        <p>Aplicación de organización de tareas, seguimiento del trabajo y gestión de estados.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>Laravel</li><li>PHP</li><li>JavaScript</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="task-manager">Ver proyecto <span aria-hidden="true">→</span></button></div>
+      </div>
+    </article>
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="decisiones-vida" aria-label="Ver detalles y capturas de Decisiones de Vida">
+        <img src="assets/img/projects/decisionesdevida.webp" alt="Captura real de Decisiones de Vida" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Proyecto educativo</span><span class="project-status">Código público</span></div>
+        <h3>Decisiones de Vida</h3>
+        <p>Minijuego educativo sobre justicia social, decisiones y sus consecuencias narrativas.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>PHP</li><li>JavaScript</li><li>CSS</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="decisiones-vida">Ver proyecto <span aria-hidden="true">→</span></button><a class="text-link code-link" href="https://github.com/jcarrozadev/decisionesdevida" target="_blank" rel="noopener noreferrer">Código <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="project-card project-extra">
+      <button class="project-visual" type="button" data-project="gestion-libros" aria-label="Ver detalles y capturas de Gestión de Libros">
+        <img src="assets/img/projects/webAppLibros.webp" alt="Captura real de Gestión de Libros" loading="lazy" decoding="async">
+        <span class="image-action" aria-hidden="true">↗</span>
+      </button>
+      <div class="project-info">
+        <div class="project-meta"><span>Aplicación educativa</span><span class="project-status">Código público</span></div>
+        <h3>Gestión de Libros</h3>
+        <p>Aplicación web para gestionar libros y materiales educativos de los cursos de un centro.</p>
+        <ul class="tech-list" aria-label="Tecnologías"><li>PHP</li><li>MySQL</li><li>HTML/CSS</li></ul>
+        <div class="project-actions"><button type="button" class="text-link" data-project="gestion-libros">Ver proyecto <span aria-hidden="true">→</span></button><a class="text-link code-link" href="https://github.com/jcarrozadev/webLibrosApp" target="_blank" rel="noopener noreferrer">Código <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+        </div>
+      </details>
+    </section>
+    <section class="section shell" id="experiencia" aria-labelledby="experience-title">
+      <div class="section-heading"><div><h2 id="experience-title">Experiencia y formación</h2><p>Mi recorrido en desarrollo web y sistemas informáticos.</p></div><a class="text-link heading-link" href="assets/cv/CV_Javier_Arias_Carroza.pdf" target="_blank" rel="noopener noreferrer" download>Currículum completo <span aria-hidden="true">↓</span></a></div>
+      <div class="career-layout">
+        <div class="career-col">
+          <h3 class="subheading">Experiencia profesional</h3>
+          <article class="career-item">
+            <div class="career-date">ENE – JUN 2025</div>
+            <div class="career-content">
+              <h4>Desarrollador web junior</h4>
+              <p class="organization">THB Hotels <span>· Formación dual y FCT</span></p>
+              <p>Seis meses de prácticas en un entorno de desarrollo profesional, con formación en Laravel 11 y 12, Bootstrap y GitHub, y colaboración con el equipo.</p>
+              <ul class="tech-list"><li>Laravel</li><li>PHP</li><li>Bootstrap</li><li>GitHub</li></ul>
+            </div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">MAY – JUN 2023</div>
+            <div class="career-content">
+              <h4>Técnico informático</h4>
+              <p class="organization">IES María Josefa Baraínca <span>· FCT</span></p>
+              <p>Soporte técnico, reparación de equipos y proyectores e instalaciones de hardware y software.</p>
+              <ul class="tech-list"><li>Soporte</li><li>Hardware</li><li>Sistemas</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="career-col">
+          <h3 class="subheading">Formación técnica</h3>
+          <article class="career-item">
+            <div class="career-date">2023 – 2025</div>
+            <div class="career-content"><h4>Desarrollo de Aplicaciones Web</h4><p class="organization">Escuela Virgen de Guadalupe</p><p>Grado Superior · Desarrollo frontend y backend, bases de datos y despliegue de aplicaciones.</p><span class="grade">Nota media: 9</span></div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">2021 – 2023</div>
+            <div class="career-content"><h4>Sistemas Microinformáticos y Redes</h4><p class="organization">Escuela Virgen de Guadalupe</p><p>Grado Medio · Redes, sistemas operativos, seguridad y mantenimiento de equipos.</p><span class="grade">Nota media: 9</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section shell" id="tecnologias" aria-labelledby="stack-title">
+      <div class="section-heading"><div><h2 id="stack-title">Tecnologías</h2><p>Stack principal y herramientas que utilizo en mis proyectos.</p></div></div>
+      <div class="stack-grid">
+        <article class="stack-item"><span class="stack-index">Backend</span><h3>PHP · Laravel</h3><p>Rutas, controladores, modelos, validaciones y lógica de negocio.</p><ul class="tech-list"><li>PHP</li><li>Laravel 11/12</li><li>MVC</li></ul></article>
+        <article class="stack-item"><span class="stack-index">Frontend</span><h3>JavaScript · HTML/CSS</h3><p>Interfaces responsive, accesibilidad e interacción en el cliente.</p><ul class="tech-list"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>Tailwind CSS</li></ul></article>
+        <article class="stack-item"><span class="stack-index">Datos</span><h3>MySQL · SQL</h3><p>Modelado relacional, consultas, migraciones y persistencia de datos.</p><ul class="tech-list"><li>MySQL</li><li>SQL Server</li></ul></article>
+        <article class="stack-item"><span class="stack-index">Herramientas</span><h3>Git · GitHub</h3><p>Control de versiones, documentación y organización del trabajo.</p><ul class="tech-list"><li>Git</li><li>GitHub</li><li>Linux</li><li>Windows</li></ul></article>
+      </div>
+      <div class="additional-stack"><strong>También trabajo con</strong><ul class="tech-list"><li>Lua / FiveM</li><li>React</li><li>Astro</li><li>NUI</li></ul></div>
+    </section>
+    <section class="section shell about-section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="about-layout">
+        <div><h2 id="about-title">Sobre mí</h2><p class="about-lead">Me gusta entender cómo funcionan las aplicaciones de principio a fin.</p></div>
+        <div class="about-copy"><p>Soy técnico superior en Desarrollo de Aplicaciones Web y técnico en Sistemas Microinformáticos y Redes. Combino el desarrollo frontend y backend con una base técnica en sistemas e infraestructura.</p><p>Trabajo en proyectos personales que me permiten practicar arquitectura modular, organización de datos y experiencia de usuario. Busco incorporarme a un equipo donde seguir creciendo como desarrollador y contribuir a proyectos reales.</p></div>
+      </div>
+    </section>
+    <section class="shell contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-box">
+        <div class="contact-main"><p class="availability"><span aria-hidden="true"></span> Abierto a oportunidades profesionales</p><h2 id="contact-title">Hablemos<span class="accent">.</span></h2><p>Busco nuevas oportunidades como desarrollador web junior. Si mi perfil encaja con tu equipo, estaré encantado de hablar.</p><a class="button button-primary" href="mailto:jariascarroza@gmail.com">Enviar email <span aria-hidden="true">↗</span></a></div>
+        <div class="contact-details">
+          <div class="contact-row"><div><span>Email</span><a href="mailto:jariascarroza@gmail.com">jariascarroza@gmail.com</a></div><button type="button" class="copy-button" data-copy="jariascarroza@gmail.com" aria-label="Copiar email">Copiar</button></div>
+          <a class="contact-row" href="https://github.com/jcarrozadev" target="_blank" rel="noopener noreferrer"><div><span>GitHub</span><strong>@jcarrozadev</strong></div><span aria-hidden="true">↗</span></a>
+          <a class="contact-row" href="https://www.linkedin.com/in/jcarrozadev/" target="_blank" rel="noopener noreferrer"><div><span>LinkedIn</span><strong>Javier Arias Carroza</strong></div><span aria-hidden="true">↗</span></a>
+          <a class="contact-row" href="assets/cv/Curriculum_2026_JavierAriasCarroza.pdf" download><div><span>Currículum</span><strong>Descargar PDF</strong></div><span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
     </section>
   </main>
-
+  <footer class="shell site-footer"><span>© 2026 Javier Arias Carroza</span><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></footer>
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header"><div><p id="dialog-category"></p><h2 id="dialog-title"></h2></div><button class="icon-button close-dialog" type="button" aria-label="Cerrar proyecto">×</button></div>
+      <div class="dialog-gallery">
+        <img id="dialog-image" alt="">
+        <div class="gallery-controls" id="gallery-controls"><button type="button" id="gallery-prev" aria-label="Captura anterior">←</button><span id="gallery-count" aria-live="polite"></span><button type="button" id="gallery-next" aria-label="Siguiente captura">→</button></div>
+      </div>
+      <div class="dialog-body"><p id="dialog-context"></p><h3>Funcionalidades</h3><ul id="dialog-features"></ul><h3>Tecnologías</h3><ul class="tech-list" id="dialog-tech"></ul><div class="dialog-footer"><span id="dialog-status"></span><a id="dialog-code" class="button button-primary" href="#" target="_blank" rel="noopener noreferrer">Ver código en GitHub ↗</a></div></div>
+    </div>
+  </dialog>
+  <script type="application/json" id="projects-data">[{"id": "lele-resin", "title": "Lele Resin", "category": "E-commerce · Full stack", "status": "En desarrollo", "image": "leleresin.webp", "desc": "Tienda online de productos personalizados con catálogo, pedidos y un panel de administración para gestionar el negocio.", "tech": ["Laravel", "PHP", "MySQL", "JavaScript", "Bootstrap"], "context": "Aplicación web para una empresa de personalización de productos. El objetivo es reunir la tienda y su gestión interna en un mismo sistema.", "features": ["Catálogo y navegación de productos.", "Gestión de pedidos, clientes, productos y facturación.", "Panel administrativo e interfaz de tienda."], "role": "Desarrollo full stack de la aplicación y sus interfaces.", "github": null, "gallery": ["leleresin.webp"]}, {"id": "gestor-guardias", "title": "Gestor de Guardias", "category": "Aplicación de gestión · DAW", "status": "Código público", "image": "guardsevg.webp", "desc": "Herramienta para centros educativos que facilita la organización de guardias, asignaciones y disponibilidad del profesorado.", "tech": ["Laravel", "PHP", "MySQL", "JavaScript"], "context": "Aplicación web orientada a la organización de las guardias de un centro educativo. Proyecto de formación en Desarrollo de Aplicaciones Web.", "features": ["Panel de administración y gestión del profesorado.", "Asignación de guardias.", "Consulta visual de disponibilidad."], "role": "Desarrollo de la aplicación de gestión y su interfaz.", "github": "https://github.com/jcarrozadev/tfc_evg", "gallery": ["guardsevg.webp"]}, {"id": "aliados-weazel", "title": "Aliados Weazel", "category": "Plataforma multimedia · FiveM", "status": "Código público", "image": "aliados_weazel.webp", "desc": "Sistema de noticias y contenidos multimedia en tiempo real para entornos multijugador, con comunicación cliente-servidor.", "tech": ["Lua", "JavaScript", "React", "MySQL"], "context": "Recurso de periodismo dentro de un entorno de rol de FiveM, con una interfaz web integrada y una arquitectura modular.", "features": ["Noticias, reportajes y emisiones en directo.", "Biblioteca multimedia y gestión económica.", "Interfaces interactivas y comunicación cliente-servidor."], "role": "Desarrollo de los módulos y la interfaz interactiva.", "github": "https://github.com/jcarrozadev/aliados_weazel", "gallery": ["aliados_weazel.webp"]}, {"id": "aliados-network", "title": "Aliados Network", "category": "Plataforma web · Proyecto personal", "status": "En desarrollo", "image": "aliados_network.webp", "desc": "Plataforma web que reúne proyectos y recursos de una comunidad de videojuegos bajo una identidad común.", "tech": ["Astro", "PHP", "MySQL", "JavaScript", "Bootstrap"], "context": "Proyecto personal para centralizar distintos servidores y proyectos de videojuegos bajo una misma marca.", "features": ["Portal de descubrimiento de proyectos.", "Información, novedades y recursos para la comunidad.", "Accesos a servicios asociados a cada juego."], "role": "Desarrollo web y estructura del portal.", "github": null, "gallery": ["aliados_network.webp"]}, {"id": "aliados-fbi", "title": "Aliados FBI", "category": "Sistema de gestión · FiveM", "status": "Repositorio privado", "image": "aliados_fbi/12.webp", "desc": "Tablet de gestión operativa en un entorno de ficción multijugador, con módulos de consulta, seguimiento y administración.", "tech": ["Lua", "JavaScript", "React", "MySQL", "HTML", "CSS"], "context": "Recurso de tablet para el entorno de rol de GTA V en FiveM. Integra distintos flujos de gestión en una interfaz común.", "features": ["Módulos administrativos y consultas.", "Seguimiento de información y sistema de radio dentro del juego.", "Control de datos e interacción cliente-servidor."], "role": "Desarrollo de los módulos, gestión de datos e interfaz.", "github": null, "gallery": ["aliados_fbi/1.webp", "aliados_fbi/2.webp", "aliados_fbi/3.webp", "aliados_fbi/4.webp", "aliados_fbi/5.webp", "aliados_fbi/6.webp", "aliados_fbi/7.webp", "aliados_fbi/8.webp", "aliados_fbi/9.webp", "aliados_fbi/10.webp", "aliados_fbi/11.webp", "aliados_fbi/12.webp", "aliados_fbi/13.webp", "aliados_fbi/14.webp", "aliados_fbi/15.webp", "aliados_fbi/16.webp", "aliados_fbi/17.webp", "aliados_fbi/18.webp", "aliados_fbi/19.webp", "aliados_fbi/20.webp", "aliados_fbi/21.webp", "aliados_fbi/22.webp", "aliados_fbi/23.webp", "aliados_fbi/24.webp", "aliados_fbi/25.webp", "aliados_fbi/26.webp", "aliados_fbi/27.webp", "aliados_fbi/28.webp", "aliados_fbi/29.webp", "aliados_fbi/31.webp", "aliados_fbi/32.webp", "aliados_fbi/33.webp", "aliados_fbi/34.webp", "aliados_fbi/35.webp", "aliados_fbi/36.webp", "aliados_fbi/37.webp"]}, {"id": "aliados-admin", "title": "Aliados Admin", "category": "Panel de administración · FiveM", "status": "Sin enlace público", "image": "aliados_admin/1.webp", "desc": "Panel de administración en tiempo real para gestionar jugadores, herramientas de moderación y datos del servidor.", "tech": ["Lua", "JavaScript", "HTML", "CSS", "NUI"], "context": "Herramienta de administración para entornos multijugador. Prioriza el acceso rápido a información y acciones de moderación.", "features": ["Gestión de jugadores y moderación.", "Control del servidor y otras herramientas del juego.", "Visualización de información en tiempo real."], "role": "Desarrollo del panel y su integración con el servidor.", "github": null, "gallery": ["aliados_admin/1.webp", "aliados_admin/2.webp", "aliados_admin/3.webp", "aliados_admin/4.webp"]}, {"id": "aliados-items", "title": "Aliados Items", "category": "Herramienta de gestión · FiveM", "status": "Código público", "image": "aliados_items.webp", "desc": "Catálogo interactivo de ítems con búsqueda, filtros, categorías y ordenación para administración del servidor.", "tech": ["Lua", "JavaScript", "HTML", "CSS"], "context": "Recurso de gestión de ítems para entornos multijugador, pensado para consultar y organizar grandes catálogos.", "features": ["Búsqueda y filtrado dinámico.", "Categorías y ordenación.", "Interfaz para administración del servidor."], "role": "Desarrollo de la interfaz y la lógica de catálogo.", "github": "https://github.com/jcarrozadev/aliados_items", "gallery": ["aliados_items.webp"]}, {"id": "concesionario", "title": "Concesionario de Coches", "category": "Aplicación CRUD · Formación dual", "status": "Código público", "image": "concesionario.webp", "desc": "Aplicación de gestión de vehículos desarrollada durante la formación dual, con operaciones CRUD.", "tech": ["Laravel", "PHP", "MySQL"], "context": "Proyecto de aprendizaje durante la formación dual centrado en la gestión de vehículos.", "features": ["Listado y gestión de vehículos.", "Operaciones de creación, consulta, actualización y eliminación."], "role": "Desarrollo de la aplicación web.", "github": "https://github.com/jcarrozadev/concesionarioCoches", "gallery": ["concesionario.webp"]}, {"id": "task-manager", "title": "Gestor de Tareas", "category": "Aplicación interna", "status": "Proyecto privado", "image": "taskManager.webp", "desc": "Aplicación de organización de tareas, seguimiento del trabajo y gestión de estados.", "tech": ["Laravel", "PHP", "JavaScript"], "context": "Herramienta interna orientada a organizar tareas y visualizar su evolución.", "features": ["Organización de tareas.", "Seguimiento del trabajo.", "Gestión de estados."], "role": "Desarrollo de la aplicación web.", "github": null, "gallery": ["taskManager.webp"]}, {"id": "decisiones-vida", "title": "Decisiones de Vida", "category": "Proyecto educativo", "status": "Código público", "image": "decisionesdevida.webp", "desc": "Minijuego educativo sobre justicia social, decisiones y sus consecuencias narrativas.", "tech": ["PHP", "JavaScript", "CSS"], "context": "Proyecto educativo interactivo centrado en situaciones y decisiones con consecuencias narrativas.", "features": ["Selección de decisiones.", "Progresión de la historia y consecuencias."], "role": "Desarrollo del minijuego web.", "github": "https://github.com/jcarrozadev/decisionesdevida", "gallery": ["decisionesdevida.webp"]}, {"id": "gestion-libros", "title": "Gestión de Libros", "category": "Aplicación educativa", "status": "Código público", "image": "webAppLibros.webp", "desc": "Aplicación web para gestionar libros y materiales educativos de los cursos de un centro.", "tech": ["PHP", "MySQL", "HTML/CSS"], "context": "Herramienta de gestión de libros y materiales educativos para un centro.", "features": ["Gestión de materiales y libros.", "Organización de información por cursos."], "role": "Desarrollo de la aplicación web.", "github": "https://github.com/jcarrozadev/webLibrosApp", "gallery": ["webAppLibros.webp"]}]</script>
 </body>
 </html>
